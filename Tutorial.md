@@ -78,6 +78,10 @@ A view in ASP.NET is a file that is written in HTML language and has some charac
 
 ![Captura 22](https://user-images.githubusercontent.com/48096206/58920058-0bd38880-86f6-11e9-919b-c4b039d8f09c.png)
 
+# **Creation of the database**
+It is important to have a connection to a database that allows us to save, display and modify the information when necessary. Therefore, we will create the database using the tool provided by ASP.NET, as we will see below.
+
+1. As a first step we must open the SQL Server object explorer. To create the database.
 
 
 
