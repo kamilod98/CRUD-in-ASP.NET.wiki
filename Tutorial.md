@@ -81,7 +81,55 @@ A view in ASP.NET is a file that is written in HTML language and has some charac
 # **Creation of the database**
 It is important to have a connection to a database that allows us to save, display and modify the information when necessary. Therefore, we will create the database using the tool provided by ASP.NET, as we will see below.
 
-1. As a first step we must open the SQL Server object explorer. To create the database.
+1. As a first step we must open the SQL Server object explorer. To create the database. Followed by this we must connect a server, by default we connect the localhost. Then we open the tabs, right click on Database and then on Add a Database, we give a name and a route and click on accept.
+
+![Captura 23](https://user-images.githubusercontent.com/48096206/59149794-dd002f80-89df-11e9-8694-f22cda7d2ee3.png)
+![Captura 24](https://user-images.githubusercontent.com/48096206/59149801-f1dcc300-89df-11e9-800d-aba5460a7d94.png)
+![Captura 25](https://user-images.githubusercontent.com/48096206/59149810-06b95680-89e0-11e9-9fb8-563620e63882.png)
+
+2. Once we have the Database, we will create some tables. For this we right click on the table folder and add new table. The tables that we will use will be the following:
+
+![Captura 26](https://user-images.githubusercontent.com/48096206/59149816-20f33480-89e0-11e9-9ff0-20be7e4376a4.png)
+![Captura 27](https://user-images.githubusercontent.com/48096206/59149827-39fbe580-89e0-11e9-8657-af8339bed498.png)
+![Captura 28](https://user-images.githubusercontent.com/48096206/59149831-4d0eb580-89e0-11e9-82c5-cdf6a9f77747.png)
+
+3. The country and gender tables will serve us to generate more interactivity in the form. When we have the tables ready, we click on the Update button and the database would be created.
+
+# **Importing the Database to the project**
+This step is quite important since we will put the database to the project.
+
+1. Inside the folder of Models we will create another folder called DataModel, once we have the folder, we right click and add >> new element. Once we are in the selection screen, we click on Data and then on ADO.NET Entity Data Model.
+
+![Captura 29](https://user-images.githubusercontent.com/48096206/59149832-55ff8700-89e0-11e9-9043-9b9fa9d46e6d.png)
+
+2. Once given in accept, we select the option of EF Designer from database and we give in following. Then we will see the option to choose the connection to the database, if your database does not appear in the list you must click on the new connection.
+
+![Captura 30](https://user-images.githubusercontent.com/48096206/59149840-657ed000-89e0-11e9-837f-e6aafa16e574.png)
+
+3. Once we are in the new window, we click on browse and find the .mdf file of the database. After this, we click on test connection and OK.
+
+![Captura 31](https://user-images.githubusercontent.com/48096206/59149841-69125700-89e0-11e9-9e30-be5751af038c.png)
+
+4. Once these steps are done, we will return to the previous window and we will have changed the name and connection, we will give in following and we will get a message to which we give Click on Yes, this will make a copy of the .mdf file to the project . In the next window we mark all the tables and finish.
+
+![Captura 32](https://user-images.githubusercontent.com/48096206/59149843-6c0d4780-89e0-11e9-9585-1b9545a24d40.png)
+
+5. Once all the previous steps are finished, we will have a diagram as follows:
+
+![Captura 33](https://user-images.githubusercontent.com/48096206/59149844-6f083800-89e0-11e9-9983-6ea84db7c99f.png)
+
+# **Creation of the DAO**
+Dao files help us to make the connection with the database. Therefore, we will create a CRUD to bring the information we have in the DB.
+
+1. Inside the folder Models we will create a folder called DataAccess. Later we will create a class whose name will be similar to NameDao.
+
+![Captura 34](https://user-images.githubusercontent.com/48096206/59149845-716a9200-89e0-11e9-8839-7ee0b4b86ded.png)
+![Captura 35](https://user-images.githubusercontent.com/48096206/59149847-74658280-89e0-11e9-9715-13de3546026d.png)
+![Captura 36](https://user-images.githubusercontent.com/48096206/59149848-762f4600-89e0-11e9-8c45-959cf2e053a1.png)
+![Captura 37](https://user-images.githubusercontent.com/48096206/59149849-77607300-89e0-11e9-9101-1bffd86ff86c.png)
+
+### **Extra information**
+All the files used will be uploaded in the repository. Visual Studio 2017 was used to make this tutorial.
 
 
 
